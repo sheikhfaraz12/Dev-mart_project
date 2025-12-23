@@ -1,11 +1,13 @@
 import React from 'react'
 
+import PageLayout from '../../components/layouts/pagelayout'
+
 const HomePage = () => {
   return (
-   <>
-   
-   <h1>Home</h1>
-   </>
+    <>
+
+      <PageLayout></PageLayout>
+    </>
   )
 }
 

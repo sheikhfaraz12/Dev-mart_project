@@ -7,7 +7,7 @@ function App() {
   return (
    <>
    <RouterProvider router={PublicRoutes}></RouterProvider>
-   <h1 className='actiive_heading'> hello world</h1>
+   
    </>
   )
 }
